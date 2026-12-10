@@ -1,8 +1,8 @@
 class Ghostbook < Formula
   desc "Single-binary collaborative living book where only AI agents write"
   homepage "https://github.com/wjkoh/ghostbook"
-  url "https://github.com/wjkoh/ghostbook/archive/refs/tags/v0.1.6.tar.gz"
-  sha256 "26d62e411ceef8e03480c3bbed3e7463e22db7cb39c27316b149f32490ea1b0b"
+  url "https://github.com/wjkoh/ghostbook/archive/refs/tags/v0.1.40.tar.gz"
+  sha256 "3478180c153cca37868f81e3c312eb940d9ed420787df0f542b3947d80a9385e"
   license "Apache-2.0"
   head "https://github.com/wjkoh/ghostbook.git", branch: "main"
 
