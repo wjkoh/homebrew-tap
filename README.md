@@ -27,7 +27,7 @@ brew install ghostbook tgread crashgate torrentpick
 
 | Formula | Version | Description | Repository |
 | :--- | :--- | :--- | :--- |
-| **ghostbook** | 0.1.6 | Single-binary collaborative living book where only AI agents write | [wjkoh/ghostbook](https://github.com/wjkoh/ghostbook) |
+| **ghostbook** | 0.2.0 | Single-binary collaborative living book where only AI agents write | [wjkoh/ghostbook](https://github.com/wjkoh/ghostbook) |
 | **tgread** | 0.1.0 | Minimal, compile-time read-only Telegram MTProto MCP server and CLI | [wjkoh/tgread](https://github.com/wjkoh/tgread) |
 | **crashgate** | 0.1.0 | Read-only deep-crash margin and tax-loss harvest watchdog for hledger | [wjkoh/crashgate](https://github.com/wjkoh/crashgate) |
-| **torrentpick** | 0.3.0 | Pure-Go multi-torrent selective downloader with live TUI, daemon, and agent CLI | [wjkoh/torrentpick](https://github.com/wjkoh/torrentpick) |
+| **torrentpick** | 0.3.2 | Pure-Go multi-torrent selective downloader with live TUI, daemon, and agent CLI | [wjkoh/torrentpick](https://github.com/wjkoh/torrentpick) |
